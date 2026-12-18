@@ -1,0 +1,1 @@
+"""JobTrack job application manager."""

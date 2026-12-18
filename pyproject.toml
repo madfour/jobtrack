@@ -1,0 +1,8 @@
+[project]
+name = "jobtrack"
+version = "0.1.0"
+description = "A local command-line job application tracker"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
